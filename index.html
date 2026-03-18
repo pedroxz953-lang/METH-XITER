@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>METH XITER</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+  }
+
+  /* TOPO */
+  header {
+    background: #ee4d2d;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  /* CONTAINER */
+  .container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  /* CARD PRODUTO */
+  .card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .preco {
+    color: #ee4d2d;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+
+  button {
+    background: #ee4d2d;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #d84324;
+  }
+
+  /* PIX BOX */
+  #pixBox {
+    display: none;
+    margin-top: 20px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+  }
+
+  .pix {
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 5px;
+    word-break: break-all;
+    font-size: 14px;
+  }
+
+  .insta {
+    margin-top: 10px;
+    background: #833AB4;
+  }
+</style>
+
+</head>
+<body>
+
+<header>🛍️METH XITER OFC</header>
+
+<div class="container">
+  <div class="card">
+    <img src="ff.jpg">
+
+    <h3>XIT ESP+AIMBIT POR </h3>
+
+    <div class="preco">R$ 5,00</div>
+
+    <button onclick="mostrarPix()">Comprar Agora</button>
+
+    <div id="pixBox">
+      <h4>💰 Pagamento via Pix</h4>
+
+      <div class="pix" id="pix">
+        feb4d7a6-ad80-4af0-8c51-98852fe68587
+      </div>
+
+      <br>
+      <button onclick="copiarPix()">Copiar Pix</button>
+
+      <button class="insta" onclick="irInstagram()">
+        Dúvidas? Chama no Instagram
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function mostrarPix() {
+  document.getElementById("pixBox").style.display = "block";
+}
+
+function copiarPix() {
+  let texto = document.getElementById("pix").innerText;
+  navigator.clipboard.writeText(texto);
+  alert("Pix copado!");
+}
+
+function irInstagram() {
+  window.open("https://instagram.com/pedroxz133", "_blank");
+}
+</script>
+
+</body>
+</html>
